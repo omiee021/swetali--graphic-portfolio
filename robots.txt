@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omiee021.github.io/swetali-portfolio/sitemap.xml
